@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | The Deep Sea Learning Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="page-about">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img class="logo" src="assets/logo.webp" alt=""> The Deep Sea Learning Hub</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="sunlight.html">Sunlight</a>
+      <a href="twilight.html">Twilight</a>
+      <a href="midnight.html">Midnight</a>
+      <a href="abyssal.html">Abyssal</a>
+      <a href="hadal.html">Hadal</a>
+      <a href="pollution.html">Pollution &amp; Quiz</a>
+      <a href="about.html" aria-current="page">About Us</a>
+    </nav>
+  </header>
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="badge">Mission Statement</span>
+        <h1>About Us</h1>
+        <p class="subtitle">We help visitors learn about ocean zones, discover marine life and protect ocean habitats.</p>
+        <p class="hero-description">The Deep Sea Learning Hub is an open-access interactive oceanography project dedicated to inspiring curiosity, ocean literacy and marine conservation.</p>
+      </div>
+      <img class="hero-image" src="assets/team.webp" alt="People reaching their hands towards the centre of a table">
+    </section>
+    <div class="about-columns">
+      <section class="about-panel" aria-labelledby="contact">
+        <div class="section-heading"><h2 id="contact">Contact &amp; Feedback</h2><p>Send your thoughts or educational questions to our team.</p></div>
+        <form id="feedback-form">
+          <label for="name">Your Name</label><input id="name" name="name" autocomplete="name" required>
+          <label for="email">Your Email</label><input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="message">Your Feedback</label><textarea id="message" name="message" rows="3" required></textarea>
+          <button type="submit" class="pill">Submit Feedback</button>
+          <p class="form-status" role="status">Demo form. Messages are not sent.</p>
+        </form>
+      </section>
+      <section class="about-panel" aria-labelledby="support">
+        <div class="section-heading"><h2 id="support">Support Marine Life</h2><p>Support ocean conservation work to reduce plastic pollution and protect vulnerable marine habitats.</p></div>
+        <div class="donation">
+          <span class="heart" aria-hidden="true">♡</span>
+          <h3>Ocean Conservation Fund</h3>
+          <!-- Replace this preview button with a link to your chosen organisation. -->
+          <button type="button" class="pill" data-dialog="donation-info" aria-haspopup="dialog">Donate for Marine Life</button>
+        </div>
+      </section>
+    </div>
+    <dialog id="donation-info" class="creature-dialog" aria-labelledby="donation-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <h2 id="donation-title">Donate for Marine Life</h2>
+      <p>This preview is not connected to a donation page.</p>
+    </dialog>
+  </main>
+</body>
+</html>

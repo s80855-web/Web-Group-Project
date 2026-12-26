@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abyssal Zone | The Deep Sea Learning Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="page-abyssal">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img class="logo" src="assets/logo.webp" alt=""> The Deep Sea Learning Hub</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="sunlight.html">Sunlight</a>
+      <a href="twilight.html">Twilight</a>
+      <a href="midnight.html">Midnight</a>
+      <a href="abyssal.html" aria-current="page">Abyssal</a>
+      <a href="hadal.html">Hadal</a>
+      <a href="pollution.html">Pollution &amp; Quiz</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="badge">Depth: 4,000–6,000 m</span>
+        <h1>Abyssal Zone</h1>
+        <p class="subtitle">Life on the seafloor</p>
+        <p class="hero-description">Also known as the abyssopelagic zone. It is cold and under extreme water pressure. Much of the abyssal seafloor consists of broad plains covered with soft sediment.</p>
+      </div>
+      <img class="hero-image" src="assets/abyssal-plain.webp" alt="Animals on an abyssal plain">
+    </section>
+    <section class="page-section">
+      <div class="section-heading"><h2>Meet the creatures</h2><p>Click any creature card to inspect stats and biological facts.</p></div>
+      <div class="creature-grid">
+        <button class="creature" type="button" data-dialog="creature-1" aria-haspopup="dialog"><img class="" src="assets/sea-cucumber.webp" alt=""><strong>Sea Cucumber</strong><span>Click to view details</span></button>
+        <button class="creature" type="button" data-dialog="creature-2" aria-haspopup="dialog"><img class="" src="assets/dumbo-octopus.webp" alt=""><strong>Dumbo Octopus</strong><span>Click to view details</span></button>
+        <button class="creature" type="button" data-dialog="creature-3" aria-haspopup="dialog"><img class="" src="assets/deep-sea-amphipod.webp" alt=""><strong>Deep-sea Amphipod</strong><span>Click to view details</span></button>
+      </div>
+    </section>
+    <section class="page-section">
+      <div class="section-heading"><h2>Marine Snow</h2><p>A major food source for abyssal ocean life</p></div>
+      <ol class="flow "><li><h3>Organic Particles Sink</h3><p>Dead plankton and other organic debris drift down from upper waters.</p></li><li><h3>Food Reaches the Seafloor</h3><p>The sinking particles settle on the sediment.</p></li><li><h3>Animals Feed</h3><p>Deposit feeders and scavengers use this material as food.</p></li></ol>
+    </section>
+    <dialog class="creature-dialog" id="creature-1" aria-labelledby="creature-1-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <header class="section-heading"><p>Abyssal Zone (4,000–6,000 m)</p><h2 id="creature-1-title">Sea Cucumber</h2></header>
+      <dl class="creature-facts">
+        <dt>Category</dt><dd>Echinoderm</dd>
+        <dt>Typical Diet</dt><dd>Organic material in sediment.</dd>
+        <dt>Adaptation Feature</dt><dd>Many sea cucumbers feed by taking in sediment and digesting the organic material.</dd>
+      </dl>
+    </dialog>
+    <dialog class="creature-dialog" id="creature-2" aria-labelledby="creature-2-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <header class="section-heading"><p>Abyssal Zone (4,000–6,000 m)</p><h2 id="creature-2-title">Dumbo Octopus</h2></header>
+      <dl class="creature-facts">
+        <dt>Category</dt><dd>Cephalopod</dd>
+        <dt>Typical Diet</dt><dd>Small worms and crustaceans.</dd>
+        <dt>Adaptation Feature</dt><dd>Flaps its ear-like fins to move through the water.</dd>
+      </dl>
+    </dialog>
+    <dialog class="creature-dialog" id="creature-3" aria-labelledby="creature-3-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <header class="section-heading"><p>Abyssal Zone (4,000–6,000 m)</p><h2 id="creature-3-title">Deep-sea Amphipod</h2></header>
+      <dl class="creature-facts">
+        <dt>Category</dt><dd>Crustacean</dd>
+        <dt>Typical Diet</dt><dd>Sunken organic matter and carrion.</dd>
+        <dt>Adaptation Feature</dt><dd>Scavenging amphipods can gather quickly around fallen food.</dd>
+      </dl>
+    </dialog>
+  </main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pollution &amp; Quiz | The Deep Sea Learning Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="page-pollution">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img class="logo" src="assets/logo.webp" alt=""> The Deep Sea Learning Hub</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="sunlight.html">Sunlight</a>
+      <a href="twilight.html">Twilight</a>
+      <a href="midnight.html">Midnight</a>
+      <a href="abyssal.html">Abyssal</a>
+      <a href="hadal.html">Hadal</a>
+      <a href="pollution.html" aria-current="page">Pollution &amp; Quiz</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="badge">Conservation Act</span>
+        <h1>Protect Our Ocean</h1>
+        <p class="subtitle">Learn how plastic, chemicals and discarded fishing gear harm marine life.</p>
+        <p class="hero-description">Microplastics have been found in deep-sea trenches. Reducing waste on land helps keep pollution out of the ocean.</p>
+      </div>
+      <img class="hero-image" src="assets/pollution.webp" alt="Plastic waste washed onto a shoreline">
+    </section>
+    <section class="page-section">
+      <div class="section-heading"><h2>How Can We Help?</h2></div>
+      <ol class="help-list">
+        <li>Switch to reusable bottles, bags and food containers to reduce waste at the source.</li>
+        <li>Sort recyclable materials correctly so rubbish stays out of storm drains and rivers.</li>
+        <li>Join a shoreline cleanup to keep coastal habitats safe for wildlife.</li>
+      </ol>
+    </section>
+    <section class="page-section">
+      <div class="section-heading"><h2>Click below to test your knowledge</h2></div>
+      <button class="quiz-launch" type="button" data-dialog="ocean-quiz" aria-haspopup="dialog"><img src="assets/quiz-time.webp" alt="Quiz Time!"></button>
+    </section>
+    <dialog id="ocean-quiz" class="quiz-dialog" aria-labelledby="quiz-title">
+      <form method="dialog"><button class="close" aria-label="Close quiz">×</button></form>
+      <h2 id="quiz-title">QUIZ TIME</h2>
+      <p class="quiz-subtitle">Answer the question</p>
+      <div class="quiz-body">
+        <form id="quiz-form">
+          <p class="quiz-counter"></p>
+          <fieldset><legend id="quiz-question"></legend><div id="quiz-choices"></div></fieldset>
+          <p id="quiz-feedback" role="status"></p>
+          <button class="pill" id="quiz-check" type="submit">Check Answer</button>
+          <button class="pill" id="quiz-next" type="button" hidden>Next Question</button>
+        </form>
+      </div>
+    </dialog>
+  </main>
+</body>
+</html>
