@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twilight Zone | The Deep Sea Learning Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="page-twilight">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img class="logo" src="assets/logo.webp" alt=""> The Deep Sea Learning Hub</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="sunlight.html">Sunlight</a>
+      <a href="twilight.html" aria-current="page">Twilight</a>
+      <a href="midnight.html">Midnight</a>
+      <a href="abyssal.html">Abyssal</a>
+      <a href="hadal.html">Hadal</a>
+      <a href="pollution.html">Pollution &amp; Quiz</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="badge">Depth: 200–1,000 m</span>
+        <h1>Twilight Zone</h1>
+        <p class="subtitle">What’s glowing in the dark</p>
+        <p class="hero-description">Also known as the mesopelagic zone. Faint blue light reaches this layer, but it is too dim for photosynthesis. Many animals produce light to hide, attract prey or communicate.</p>
+      </div>
+      <img class="hero-image" src="assets/jellyfish.webp" alt="Blue jellyfish against dark water">
+    </section>
+    <section class="page-section">
+      <div class="section-heading"><h2>Explore the Twilight Zone</h2><p>Watch the video to learn more about this ocean zone.</p></div>
+      <div class="zone-video">
+        <iframe src="https://www.youtube.com/embed/o_Zs8UdCArM" title="Twilight Zone educational video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p><a href="https://www.youtube.com/watch?v=o_Zs8UdCArM" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+    </section>
+    <section class="page-section">
+      <div class="section-heading"><h2>Meet the creatures</h2><p>Click any creature card to inspect stats and biological facts.</p></div>
+      <div class="creature-grid">
+        <button class="creature" type="button" data-dialog="creature-1" aria-haspopup="dialog"><img class="" src="assets/hatchetfish.webp" alt=""><strong>Hatchetfish</strong><span>Click to view details</span></button>
+        <button class="creature" type="button" data-dialog="creature-2" aria-haspopup="dialog"><img class="" src="assets/lanternfish.webp" alt=""><strong>Lanternfish</strong><span>Click to view details</span></button>
+        <button class="creature" type="button" data-dialog="creature-3" aria-haspopup="dialog"><img class="" src="assets/bristlemouth.webp" alt=""><strong>Bristlemouth</strong><span>Click to view details</span></button>
+      </div>
+    </section>
+    <section class="page-section">
+      <div class="section-heading"><h2>Tap a glow</h2><p>Interactive bioluminescence explorer</p></div>
+      <div class="glow-panel"><p>Tap any glowing dot below</p><div class="glow-dots"><button class="glow" type="button" data-dialog="glow-1" aria-label="Explore Hatchetfish bioluminescence" aria-haspopup="dialog"><span></span></button><button class="glow" type="button" data-dialog="glow-2" aria-label="Explore Lanternfish bioluminescence" aria-haspopup="dialog"><span></span></button><button class="glow" type="button" data-dialog="glow-3" aria-label="Explore Bristlemouth bioluminescence" aria-haspopup="dialog"><span></span></button></div></div>
+    </section>
+    <dialog class="creature-dialog" id="creature-1" aria-labelledby="creature-1-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <header class="section-heading"><p>Twilight Zone (200–1,000 m)</p><h2 id="creature-1-title">Hatchetfish</h2></header>
+      <dl class="creature-facts">
+        <dt>Category</dt><dd>Mesopelagic fish</dd>
+        <dt>Typical Diet</dt><dd>Small crustaceans and plankton.</dd>
+        <dt>Adaptation Feature</dt><dd>Light organs along its belly help it blend into the faint light from above.</dd>
+      </dl>
+    </dialog>
+    <dialog class="creature-dialog" id="creature-2" aria-labelledby="creature-2-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <header class="section-heading"><p>Twilight Zone (200–1,000 m)</p><h2 id="creature-2-title">Lanternfish</h2></header>
+      <dl class="creature-facts">
+        <dt>Category</dt><dd>Mesopelagic fish</dd>
+        <dt>Typical Diet</dt><dd>Copepods and amphipods.</dd>
+        <dt>Adaptation Feature</dt><dd>Many lanternfish swim towards the surface at night to feed.</dd>
+      </dl>
+    </dialog>
+    <dialog class="creature-dialog" id="creature-3" aria-labelledby="creature-3-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <header class="section-heading"><p>Twilight Zone (200–1,000 m)</p><h2 id="creature-3-title">Bristlemouth</h2></header>
+      <dl class="creature-facts">
+        <dt>Category</dt><dd>Deep-sea fish</dd>
+        <dt>Typical Diet</dt><dd>Small crustaceans and plankton.</dd>
+        <dt>Adaptation Feature</dt><dd>Some bristlemouths use light organs to reduce their silhouette.</dd>
+      </dl>
+    </dialog>
+    <dialog class="creature-dialog" id="glow-1" aria-labelledby="glow-1-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <header class="section-heading"><p>Twilight Bioluminescence</p><h2 id="glow-1-title">Hatchetfish</h2></header>
+      <dl class="creature-facts">
+        <dt>Category</dt><dd>Bioluminescent fish</dd>
+        <dt>Typical Diet</dt><dd>Small crustaceans and plankton.</dd>
+        <dt>Adaptation Feature</dt><dd>Produces light on its underside to blend into faint light from above.</dd>
+      </dl>
+    </dialog>
+    <dialog class="creature-dialog" id="glow-2" aria-labelledby="glow-2-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <header class="section-heading"><p>Twilight Bioluminescence</p><h2 id="glow-2-title">Lanternfish</h2></header>
+      <dl class="creature-facts">
+        <dt>Category</dt><dd>Bioluminescent fish</dd>
+        <dt>Typical Diet</dt><dd>Copepods and amphipods.</dd>
+        <dt>Adaptation Feature</dt><dd>Light organs along its belly can help hide its outline from predators below.</dd>
+      </dl>
+    </dialog>
+    <dialog class="creature-dialog" id="glow-3" aria-labelledby="glow-3-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <header class="section-heading"><p>Twilight Bioluminescence</p><h2 id="glow-3-title">Bristlemouth</h2></header>
+      <dl class="creature-facts">
+        <dt>Category</dt><dd>Bioluminescent fish</dd>
+        <dt>Typical Diet</dt><dd>Small crustaceans and plankton.</dd>
+        <dt>Adaptation Feature</dt><dd>Some species use rows of light organs to reduce their silhouette.</dd>
+      </dl>
+    </dialog>
+  </main>
+</body>
+</html>
